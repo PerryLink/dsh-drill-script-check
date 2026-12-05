@@ -11,8 +11,6 @@
 
 Um verificador do DeepSeek Harness para responsáveis de segurança e de gestão de emergências: lê o cabeçalho do simulacro mais uma linha por etapa e verifica a completude e a aritmética do próprio guião. Lista apenas as diferenças que consegue apontar dentro do material: não emite veredicto de conformidade nem atribui responsabilidade.
 
-Última verificação: DeepSeek Harness.
-
 Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
