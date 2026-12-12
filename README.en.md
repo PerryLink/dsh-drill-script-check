@@ -7,13 +7,13 @@
 
 # dsh-drill-script-check
 
-Current version `0.2.14`.
+Current version `0.2.15`.
 
 **Turn one emergency drill script into a difference list — which row, which column, what is off, and how to fix it.**
 
 A DeepSeek Harness checker for safety and emergency managers: it reads the drill header plus one row per step and checks that script's own completeness and arithmetic. It lists only differences it can point to inside the material — no compliance verdict, no liability finding.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
