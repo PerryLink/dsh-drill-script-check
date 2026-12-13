@@ -8,6 +8,8 @@
 
 # dsh-drill-script-check
 
+Versão atual `0.2.19`.
+
 **Transforma um guião de simulacro de emergência numa lista de diferenças: que linha, que coluna, o que falta e como corrigir.**
 
 Um verificador do DeepSeek Harness para responsáveis de segurança e de gestão de emergências: lê o cabeçalho do simulacro mais uma linha por etapa e verifica a completude e a aritmética do próprio guião. Lista apenas as diferenças que consegue apontar dentro do material: não emite veredicto de conformidade nem atribui responsabilidade.
