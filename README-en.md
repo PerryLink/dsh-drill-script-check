@@ -7,7 +7,7 @@
 
 # dsh-drill-script-check
 
-Current version `0.2.17`.
+Current version `0.2.18`.
 
 **Turn one emergency drill script into a difference list — which row, which column, what is off, and how to fix it.**
 
@@ -142,9 +142,9 @@ rows:
 
 ### Examples
 
-![dsh-drill-script-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-demo.gif)
+![dsh-drill-script-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 **Tool** `drill_script_check`
 
