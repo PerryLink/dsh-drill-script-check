@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-en-light.webp" width="100%" alt="dsh-drill-script-check banner: left, the plugin name and two value lines; right, one drill script sheet (header with drill, organiser and planned total; three steps, the third missing both phase and script, the two cells ringed) leading to a finding card DR-001 · warn · row 3 · phase with found, expected and fix; 6+5+4=15 matches the planned total; differences only, no verdict">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png" width="100%" alt="dsh-drill-script-check real tool-result card: the drill_script_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report">
 </picture>
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>drill_script_check</code> tool result — the material file path as input and the tool's genuine Markdown report as output. The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-drill-script-check
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Turn one emergency drill script into a difference list — which row, which column, what is off, and how to fix it.**
 
@@ -340,7 +341,7 @@ The plugin is **data-only**: `src/model.ts` declares the table shape and materia
 | `samples/quickstart/` | The one-minute trial sample and its expected output |
 | `scripts/` | Mechanical gates and README asset generation |
 
-README images: `docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` and `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow draws the localized hero, a hand-written SVG draws the rule × field matrix). The structure diagram carries command-surface tokens, rule and field identifiers, and short English notes only, so all five languages share it:
+Programmatic image refresh (the legacy hero banners and the rule × field matrix): `docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` and `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow draws the localized hero, a hand-written SVG draws the rule × field matrix; the structure diagram carries command-surface tokens, rule and field identifiers, and short English notes only, so all five languages share it). The **README hero is now a real screenshot**, `docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png`, captured with Playwright after the DSH v0.3.0-rc.1 Web UI rendered a fixture session with the tool's real output built by the `00-live/fleet-2026-12-13/assets/toolview-capture/` pipeline inside an isolated `DSH_HOME` (2026-12-13). Re-generate the programmatic images with:
 
 ```sh
 python scripts/gen-readme-assets.py

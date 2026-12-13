@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-zh-light.webp" width="100%" alt="dsh-drill-script-check 横幅：左侧是插件名与两行价值说明；右侧是一张演练脚本（表头为演练名称、组织单位、计划总时长，三个环节各一行，第 3 行的演练阶段与脚本内容为空并被琥珀色圈出），引出一张判定卡 DR-001 · warn · 第 3 行 phase，逐行列出 found、expected、fix；6+5+4=15 表示计划时长合计与表头总时长一致；只列差异，不下合规结论">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png" width="100%" alt="dsh-drill-script-check 真实工具结果卡片：DeepSeek Harness Web UI 中 drill_script_check 工具调用展开后的输入参数与输出核对报告">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>drill_script_check</code> 工具结果的真实渲染——输入为材料文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-drill-script-check
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **把一份应急演练脚本读成一张差异清单——哪一行、哪一栏、差什么、怎么补，逐条指认。**
 
@@ -340,7 +341,7 @@ pnpm pack                                # 发布 tarball
 | `samples/quickstart/` | 一分钟试跑样例与期望输出 |
 | `scripts/` | 门禁脚本与配图生成 |
 
-配图复跑：`docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` 与 `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` 均由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画按语言本地化的 hero，手写 SVG 画规则×字段矩阵）；结构图只放命令面 token、规则/字段标识与简短英文注记，五语共用：
+程序化配图复跑（旧的 hero 横幅与规则×字段矩阵结构图）：`docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` 与 `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` 均由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画按语言本地化的 hero，手写 SVG 画规则×字段矩阵；结构图只放命令面 token、规则/字段标识与简短英文注记，五语共用）。**README 的 hero 已换成真实截图** `docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH v0.3.0-rc.1 Web UI 渲染并 Playwright 截图（2026-12-13）。重新生成程序化配图：
 
 ```sh
 python scripts/gen-readme-assets.py

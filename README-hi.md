@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-en-light.webp" width="100%" alt="dsh-drill-script-check बैनर: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर एक अभ्यास स्क्रिप्ट (शीर्षक में अभ्यास नाम, आयोजक और नियोजित अवधि; तीन चरण, तीसरे में चरण और स्क्रिप्ट दोनों खाली और घेरे हुए) से निकलता निष्कर्ष कार्ड DR-001 · warn · पंक्ति 3 · phase, जिसमें found, expected और fix हैं; 6+5+4=15 नियोजित अवधि के बराबर; केवल अंतर, कोई निर्णय नहीं">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png" width="100%" alt="dsh-drill-script-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में drill_script_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और आउटपुट जाँच रिपोर्ट के साथ">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>drill_script_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में सामग्री फ़ाइल का पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-drill-script-check
 
@@ -338,7 +339,7 @@ pnpm pack                                # प्रकाशित tarball
 | `samples/quickstart/` | एक मिनट का परीक्षण नमूना और अपेक्षित आउटपुट |
 | `scripts/` | यांत्रिक गेट और README चित्र निर्माण |
 
-README चित्र: `docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` और `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनते हैं (Pillow स्थानीयकृत hero बनाता है, हाथ से लिखा SVG नियम × फ़ील्ड मैट्रिक्स बनाता है)। संरचना चित्र में केवल कमांड token, नियम/फ़ील्ड पहचानकर्ता और छोटी अंग्रेज़ी टिप्पणियाँ हैं, इसलिए पाँचों भाषाएँ इसे साझा करती हैं:
+प्रोग्रामेटिक चित्र पुनः बनाना (पुराने hero बैनर और नियम × फ़ील्ड मैट्रिक्स): `docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` और `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनते हैं (Pillow स्थानीयकृत hero बनाता है, हाथ से लिखा SVG नियम × फ़ील्ड मैट्रिक्स बनाता है; संरचना चित्र में केवल कमांड token, नियम/फ़ील्ड पहचानकर्ता और छोटी अंग्रेज़ी टिप्पणियाँ हैं, इसलिए पाँचों भाषाएँ इसे साझा करती हैं)। **README का hero अब वास्तविक स्क्रीनशॉट है**: `docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png`, जिसे DSH v0.3.0-rc.1 Web UI द्वारा वास्तविक टूल-आउटपुट वाले सत्र को रेंडर करने के बाद Playwright से लिया गया; सत्र `00-live/fleet-2026-12-13/assets/toolview-capture/` की पाइपलाइन ने अलग `DSH_HOME` में बनाया (2026-12-13)। प्रोग्रामेटिक चित्र इससे दोबारा बनाएँ:
 
 ```sh
 python scripts/gen-readme-assets.py

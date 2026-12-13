@@ -1,6 +1,6 @@
 {
   "name": "dsh-drill-script-check",
-  "version": "0.2.18",
+  "version": "0.2.19",
   "description": "应急演练脚本核对（按阶段、响应分级、指挥与资源要素核对脚本齐备，仅提示差异，不作出定性结论）",
   "type": "module",
   "main": "lib/index.mjs",
@@ -28,7 +28,8 @@
     "SECURITY.md",
     "docs/assets/quickstart.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",

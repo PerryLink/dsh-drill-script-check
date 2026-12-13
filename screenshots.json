@@ -12,5 +12,38 @@
     "alt": "Animated dsh-drill-script-check terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-drill-script-check real tool-result card: the drill_script_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the drill_script_check tool result from a fixture session built with the tool's real output (33-test checker; 1 warn, 2 skipped). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T11:44:56.453Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-c/toolview-drill-script-20261213/session.v4.jsonl",
+    "session_id": "toolview-drill-script-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-c/scripts/capture-real-v2.mjs <token-url-file> toolview-drill-script-20261213 drill_script_check docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"drill_script_check\"]",
+      "card_state_ok": "[data-tool=\"drill_script_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"drill_script_check\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"drill_script_check\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"drill_script_check\" and the absolute sample path",
+      "output section is the tool's real render() text, starting with \"# dsh-drill-script-check 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+      "output contains \"## 差异明细\" and \"### warn（1 条）\"",
+      "output contains \"`DR-001` [第1行 · 字段 phase] 第 1 行 phase、script 都为空\"",
+      "output contains \"`DR-003`：规则库未配置 values\" and \"`DR-004`：材料中没有满足「script」条件的行，本条不适用\"",
+      "zero page errors; viewport 1440x900"
+    ],
+    "image_sha256": "1a1c7934f6b9cede5f028a1ef5e6e30f0d129c4c35fc344ea3e8f56114e9b52b",
+    "image_bytes": 110002
   }
 ]

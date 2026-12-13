@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-hero-en-light.webp" width="100%" alt="Faixa do dsh-drill-script-check: à esquerda o nome do plugin e duas linhas de valor; à direita um guião de simulacro (cabeçalho com nome, entidade organizadora e duração prevista; três etapas, a terceira sem fase nem conteúdo, ambas as células assinaladas) que conduz a um cartão de achado DR-001 · warn · linha 3 · phase com found, expected e fix; 6+5+4=15 igual à duração prevista; apenas diferenças, sem veredicto">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-drill-script-check/main/docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado da ferramenta dsh-drill-script-check: a chamada drill_script_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de saída">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>drill_script_check</code> — o caminho do material como entrada e o relatório Markdown real da ferramenta como saída. A sessão é um fixture construído a partir da saída real e carregado pelo host, não um mockup.</sub>
 
 # dsh-drill-script-check
 
@@ -338,7 +339,7 @@ O plugin é **só dados**: `src/model.ts` declara a forma da tabela e o contrato
 | `samples/quickstart/` | A amostra de teste de um minuto e a saída esperada |
 | `scripts/` | Portas mecânicas e geração de recursos do README |
 
-Imagens do README: `docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` e `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` são geradas programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (o Pillow desenha o hero localizado e um SVG escrito à mão desenha a matriz regra × campo). O diagrama contém apenas tokens de comandos, identificadores de regras e campos, e notas breves em inglês, por isso os cinco idiomas partilham-no:
+Atualização programática de imagens (os banners hero herdados e a matriz regra × campo): `docs/assets/dsh-drill-script-check-hero-{zh,en}-{light,dark}.webp` e `docs/assets/dsh-drill-script-check-flow-v5-{light,dark}.svg` são geradas programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (o Pillow desenha o hero localizado, um SVG escrito à mão desenha a matriz regra × campo; o diagrama contém apenas tokens de comandos, identificadores de regras e campos, e notas breves em inglês, por isso os cinco idiomas partilham-no). O **hero do README é agora uma captura real**, `docs/assets/dsh-drill-script-check-tool-card-2026-12-13.png`, obtida com Playwright depois de a interface web do DSH v0.3.0-rc.1 renderizar uma sessão fixture com a saída real da ferramenta criada pela pipeline em `00-live/fleet-2026-12-13/assets/toolview-capture/` num `DSH_HOME` isolado (2026-12-13). Regerar as imagens programáticas com:
 
 ```sh
 python scripts/gen-readme-assets.py
