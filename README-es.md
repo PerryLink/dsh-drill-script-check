@@ -8,7 +8,7 @@
 
 # dsh-drill-script-check
 
-Versión actual `0.2.19`.
+Versión actual `0.2.20`.
 
 **Convierte un guion de simulacro de emergencia en una lista de diferencias: qué fila, qué columna, qué falta y cómo corregirlo.**
 
