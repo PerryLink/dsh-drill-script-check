@@ -41,6 +41,7 @@ export const SPEC: TableSpec = {
   plannedAt: ['plannedAt', '计划日期', '演练日期'],
   venue: ['venue', '演练地点', '地点'],
   participants: ['participants', '参演单位', '参演人数'],
+  totalDurationMin: ['totalDurationMin', '演练总时长', '总时长', '演练时长'],
   checkedAt: ['checkedAt', '核对日期'],
   },
 }

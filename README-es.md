@@ -185,6 +185,8 @@ rows:
 | ¿Qué debe contener la columna de punto clave de una etapa? | `DR-006` exige que la columna `checkpoint` —el nodo clave junto con su condición de juicio— esté rellena en la etapa. Comprueba que se haya escrito algo, no que la condición sea observable o adecuada. |
 | Una fase se divide en tres filas de acción y dos llevan el mismo número de etapa. | `DR-007` informa del `stepNo` repetido, porque una repetición hace poco fiables el total de duración y el recuento de etapas. Dividir una fase en varias filas de acción es normal: dé a cada fila su propio número. |
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Configuración
 
 Todos los ajustes son campos Schemastery de `src/config.ts`, modificables desde `cordis.yml` sin tocar código; los umbrales por regla viven en el paquete de reglas bajo `rules/`.
@@ -297,7 +299,7 @@ Los datos de las reglas viven en `rules/drill-script-check.yaml`. La cabecera de
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado que acepta `0.2.0-rc.2` y `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el anfitrión lo impone desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado que acepta `0.2.0-rc.2` y `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el anfitrión lo impone desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamadas a modelos) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un directorio completo use `ptc`, así el coste del esquema se paga una vez |

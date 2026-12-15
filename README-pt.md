@@ -185,6 +185,8 @@ rows:
 | O que deve conter a coluna de ponto crítico de uma etapa? | `DR-006` exige que a coluna `checkpoint` — o nó crítico com a sua condição de julgamento — esteja preenchida na etapa. Verifica se algo foi escrito, não se a condição é observável ou adequada. |
 | Uma fase está dividida em três linhas de ação e duas levam o mesmo número de etapa. | `DR-007` reporta o `stepNo` repetido, porque uma repetição torna o total de duração e a contagem de etapas pouco fiáveis. Dividir uma fase em várias linhas de ação é normal — dê a cada linha o seu próprio número. |
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Configuração
 
 Todos os ajustes são campos Schemastery de `src/config.ts`, alteráveis a partir de `cordis.yml` sem tocar em código; os limiares por regra vivem no pacote de regras em `rules/`.
@@ -297,7 +299,7 @@ Os dados das regras vivem em `rules/drill-script-check.yaml`. O cabeçalho do pa
 
 | Superfície | Estado |
 |---|---|
-| Harness | Intervalo de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado que aceita `0.2.0-rc.2` e `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.3.0` e é imposto pelo anfitrião desde 0.2.1 |
+| Harness | Intervalo de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado que aceita `0.2.0-rc.2` e `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` e é imposto pelo anfitrião desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamadas a modelos) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para um diretório completo use `ptc`, assim o custo do esquema é pago uma vez |
