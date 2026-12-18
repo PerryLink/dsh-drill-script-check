@@ -8,18 +8,18 @@
 
 # dsh-drill-script-check
 
-वर्तमान संस्करण `0.2.20`।
+वर्तमान संस्करण `0.2.21`।
 
 **एक आपातकालीन अभ्यास स्क्रिप्ट को अंतरों की सूची में बदलें — कौन-सी पंक्ति, कौन-सा कॉलम, क्या कम है और कैसे ठीक करें।**
 
 सुरक्षा प्रबंधकों और आपातकालीन प्रबंधन कर्मियों के लिए DeepSeek Harness जाँच प्लगइन: अभ्यास हेडर और हर चरण की एक पंक्ति पढ़कर स्क्रिप्ट की पूर्णता और अंकगणित की जाँच करता है। यह केवल उन अंतरों को सूचीबद्ध करता है जिन्हें सामग्री के भीतर इंगित किया जा सकता है — अनुपालन का निर्णय नहीं, दायित्व का निर्धारण नहीं।
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.3.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
+[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
 [![npm](https://img.shields.io/npm/v/dsh-drill-script-check?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-drill-script-check)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-drill-script-check/ci.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-drill-script-check/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24-339933?style=flat-square&labelColor=2B3245)](#संगतता)
