@@ -8,7 +8,7 @@
 
 # dsh-drill-script-check
 
-Current version `0.2.22`.
+Current version `0.2.23`.
 
 **Turn one emergency drill script into a difference list — which row, which column, what is off, and how to fix it.**
 
