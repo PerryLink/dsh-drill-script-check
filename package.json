@@ -1,6 +1,6 @@
 {
   "name": "dsh-drill-script-check",
-  "version": "0.2.23",
+  "version": "0.2.24",
   "description": "应急演练脚本核对插件：按演练阶段、响应分级、指挥人、资源清单与时长合计核对脚本齐备性并定位逐行差异。",
   "type": "module",
   "main": "lib/index.mjs",
