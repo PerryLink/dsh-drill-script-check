@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -59,6 +59,11 @@ node samples/quickstart/run.mjs
 请用 drill_script_check 核对 samples/quickstart/input/DR-001-unsafe.json 这份应急演练脚本。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **8 条可配置演练脚本规则（`DR-001`–`DR-008`）**：覆盖演练阶段/脚本内容齐备、指挥人明确、本机构响应级别取值校核（`DR-003`）、脚本动作资源配套（`DR-004`）、各环节计划时长与表头总时长合计一致（`DR-005`）、关键节点判定条件、环节序号唯一与表头声明。
@@ -108,7 +113,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 
 ## 扩展与进阶
