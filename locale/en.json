@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Drill script check",
-    "description": "Turn one emergency drill script into a difference list — which row, which column, what is off, and how to fix it."
+    "description": "Turn one emergency drill script into a difference list — which row, which column, what is off, and how to fix it.",
+    "detail": "docs/MARKET-en.md"
   }
 }
